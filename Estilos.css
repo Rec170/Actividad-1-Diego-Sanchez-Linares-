@@ -1,0 +1,156 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  text-align: center;
+  margin: 0;
+}
+
+.header {
+  background: linear-gradient(135deg, #3a4f7a, #5c6f91);
+  padding: 50px 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+h1 {
+  background: rgba(66, 188, 197, 0.2);
+  color: #ffffff;
+  display: inline-block;
+  margin: 0 auto;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+h2 {
+  color: #2980b9;
+  margin-bottom: 15px;
+}
+
+.inicio,
+.texto {
+  width: 60%;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 25px auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.inicio {
+  border-left: 6px solid #f39c12;
+}
+
+.texto {
+  border-left: 6px solid #3498db;
+}
+
+.letra {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2c3e50;
+}
+
+ol {
+  text-align: left;
+  margin: 15px auto;
+  width: fit-content;
+}
+
+ol li {
+  margin: 8px 0;
+  color: #34495e;
+}
+
+.contenidor {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+}
+
+.cuadro {
+  width: 260px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border-top: 5px solid #3498db;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contenedor {
+  text-align: center;
+}
+
+.Mantenimiento,
+.Basica,
+.Preventivo {
+  width: 30%;
+  display: inline-block;
+  vertical-align: top;
+  background: #ffffff;
+  padding: 25px 20px;
+  margin: 15px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.Mantenimiento { border-top: 6px solid #27ae60; }
+.Basica { border-top: 6px solid #8e44ad; }
+.Preventivo { border-top: 6px solid #e67e22; }
+
+.Mantenimiento p,
+.Basica p,
+.Preventivo p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+
+img {
+  margin-top: 15px;
+  border-radius: 12px;
+  max-width: 100%;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+
+.footer {
+  background: #1f2d3d;
+  color: rgba(156, 235, 66, 0.692);
+  padding: 25px;
+  margin-top: 50px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer a {
+  color: #f1c40f;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .inicio,
+  .texto {
+    width: 90%;
+  }
+
+  .Mantenimiento,
+  .Basica,
+  .Preventivo {
+    width: 90%;
+    display: block;
+    margin: 20px auto;
+  }
+}
